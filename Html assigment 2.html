@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+    <head>
+<title>ALON</title>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mishal — Resume</title>
+  <style>
+    :root { --accent:#0b72b9; --muted:#6b7280; --bg:#f7fafc }
+    * { box-sizing:border-box }
+    body {
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      line-height:1.4; margin:0;
+      background:var(--bg); color:#111;
+    }
+    .container {
+      max-width:900px; margin:32px auto; padding:28px; background:#fff;
+      border-radius:12px; box-shadow:0 6px 24px rgba(15,23,42,.06);
+    }
+    header { display:flex; gap:20px; align-items:center }
+    .photo {
+      width:110px; height:110px; border-radius:12px;
+      background:linear-gradient(135deg,#e6eef8,#fff);
+      display:flex; align-items:center; justify-content:center;
+      overflow:hidden; border:1px solid #e6eef8;
+    }
+    .photo img { width:100%; height:100%; object-fit:cover }
+    h1 { margin:0; font-size:22px }
+    .meta { margin-left:auto; text-align:right }
+    .meta a {
+      display:block; color:var(--accent);
+      text-decoration:none; font-weight:600;
+    }
+    .pretty-link {
+      display:inline-block; margin-top:4px;
+      background:#e7f2ff; padding:6px 10px;
+      border-radius:6px; font-size:13px;
+      border:1px solid #d9e9ff;
+    }
+    .sub { color:var(--muted); font-size:13px }
+    .section { margin-top:20px }
+    .grid {
+      display:grid;
+      grid-template-columns:1fr 320px;
+      gap:28px;
+    }
+    .card {
+      background:#fbfdff; padding:18px;
+      border-radius:10px; border:1px solid #f1f5f9;
+    }
+    .label {
+      font-weight:700; color:var(--accent);
+      font-size:13px; margin-bottom:8px;
+    }
+    table { width:100%; border-collapse:collapse }
+    td,th { padding:6px 8px; vertical-align:top }
+    th {
+      width:36%; text-align:left;
+      color:var(--muted); font-weight:600;
+    }
+    ul { margin:8px 0 0 16px }
+    .skills { display:flex; flex-wrap:wrap; gap:8px }
+    .chip {
+      background:#eef6ff; padding:6px 10px;
+      border-radius:999px; font-size:13px;
+      border:1px solid #e6f0fb;
+    }
+    footer {
+      margin-top:26px; padding-top:12px;
+      border-top:1px dashed #eef2f7;
+      color:var(--muted); font-size:13px; text-align:center;
+    }
+    @media(max-width:880px){ .grid{ grid-template-columns:1fr } .meta{ text-align:left; margin-left:0 } }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="photo">
+        <!-- Replace with your actual photo file name -->
+        <img src="OIP (1).jpg" alt="html image">
+      </div>
+
+      <div>
+        <h1>Mishal</h1>
+        <div class="sub">Computer Engineering · Robotics · Drone Deployment</div>
+        <div style="margin-top:8px;color:var(--muted)">
+          Email: <a href="mailto:mishal@gmail.com">mishal@gmail.com</a>
+          · Phone: <a href="tel:+923278643464">+92 3001234567</a>
+        </div>
+      </div>
+
+      <div class="meta">
+        <a class="pretty-link" href="https://linkedin.com/in/mishal">LinkedIn</a>
+        <a class="pretty-link" href="https://github.com/mishal">GitHub</a>
+        <div class="sub">© 2025 Mishal</div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="card">
+        <div class="label">Objective</div>
+        <p>Motivated computer engineering student seeking an internship to apply academic 
+          knowledge in Machine Learning, Robotics, and Drone Technology. Dedicated to writing clean,
+          efficient code and eager to learn new technologies in a professional environment.</p>
+      </div>
+    </section>
+
+    <section class="section grid">
+      <div>
+        <div class="card">
+          <div class="label">Education History</div>
+          <table>
+            <tr><th>BS Computer Engineering</th><td>2024 - Present — In Progress (GPA: 3.5)</td></tr>
+            <tr><th>Intermediate (FSc)</th><td>APS College — 2018 - 2020 — Grade: A+</td></tr>
+            <tr><th>Matriculation</th><td>APS School — 2015 - 2017 — Grade: A+</td></tr>
+          </table>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <div class="label">Experience</div>
+          <p><strong>Drone Deployment</strong><br>January 2022 - Present</p>
+          <div class="label" style="margin-top:12px">Skills in Robotics</div>
+          <ul>
+            <li>Advanced drone navigation and autonomous flight setup</li>
+            <li>Experience with QGroundControl and PX4 mission planning</li>
+            <li>Sensor integration including GPS, LiDAR, and IMU systems</li>
+            <li>Hands-on experience assembling and tuning custom drone frames</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <div class="label">Courses Taken</div>
+          <ul>
+            <li>Introduction to Programming (C++)</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <div class="label">Certifications & Awards</div>
+          <ul>
+            <li>Google IT Support Professional Certificate</li>
+            <li>Introduction to Cybersecurity — Cisco Networking Academy</li>
+            <li>Drone Mapping & Surveying Certification — DroneDeploy Academy</li>
+            <li>STEM Robotics Workshop Achievement Award</li>
+          </ul>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card">
+          <div class="label">Skills</div>
+          <div class="skills">
+            <span class="chip">HTML5 &amp; CSS3</span>
+            <span class="chip">JavaScript (Basic)</span>
+            <span class="chip">Python</span>
+            <span class="chip">Microsoft Office</span>
+            <span class="chip">Communication</span>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <div class="label">Industry-Specific Skills</div>
+          <ul>
+            <li>Drone mission planning for mapping & surveying</li>
+            <li>Electronics soldering, circuit assembly & troubleshooting</li>
+            <li>Experience with microcontrollers (Arduino, ESP32)</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <div class="label">Extracurricular Activities</div>
+          <ul>
+            <li>Lead Organizer – Women in Tech Robotics Meetup</li>
+            <li>Volunteer – Girls Who Code Pakistan Chapter</li>
+            <li>Mentor – STEM & Robotics Club for Girls</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <div class="label">References</div>
+          <p>Available upon request via email.</p>
+        </div>
+      </aside>
+    </section>
+
+    <footer>
+      <div>Profile Photo · Email: mishal@gmail.com · Phone: +92 3278643464</div>
+    </footer>
+  </main>
+</body>
+</html>
+
